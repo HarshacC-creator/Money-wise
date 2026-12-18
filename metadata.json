@@ -1,0 +1,8 @@
+{
+  "name": "MoneyWise — Pocket Money and Savings Tracker",
+  "description": "A modern pocket money, expense tracking, budgeting, and savings goal platform built for students and young earners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
